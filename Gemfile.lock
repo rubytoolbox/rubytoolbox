@@ -75,7 +75,7 @@ GEM
       securerandom (>= 0.3)
       tzinfo (~> 2.0, >= 2.0.5)
       uri (>= 0.13.1)
-    addressable (2.9.2)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     appsignal (5.0.7)
       logger
@@ -338,7 +338,7 @@ GEM
       reline (>= 0.6.0)
     pry-rails (0.3.11)
       pry (>= 0.13.0)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     puma (8.1.2)
       nio4r (~> 2.0)
     raabro (1.5.0)
